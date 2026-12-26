@@ -6,6 +6,9 @@ __pycache__/
 *.pyc
 *.pyo
 *.pyd
+.pytest_cache/
+.coverage
+htmlcov/
 
 # User Personal Data & Memory (DO NOT COMMIT)
 memory.json
@@ -17,11 +20,21 @@ config.json
 data/
 frieren_runtime.log
 frieren_runtime.log.*
+*.log
+.env
+.env.local
 
-# macOS metadata & temporary files
+# Build & Packaging artifacts
+src-tauri/target/
+build/
+dist/
+
+# OS metadata & temporary files
 .DS_Store
 .AppleDouble
 .LSOverride
 ._*
 .Spotlight-V100
 .Trashes
+Thumbs.db
+Desktop.ini
